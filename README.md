@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohamed Ali
 
-<!--
-**Moha4414/Moha4414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a networking student currently studying for my CCNA.
+I am also learning Python and Linux to become a network
+automation and cybersecurity engineer.
 
-Here are some ideas to get you started:
+## What I am learning
+- Networking — CCNA (routing, switching, IP, VLANs)
+- Python — automation and scripting
+- Linux — command line and system administration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My goal
+To become an independent programmer who can build
+network tools and security scripts without relying on AI.
+
+## Progress
+| Day | What I learned |
+|-----|----------------|
+| Day 1 | Created GitHub profile, started Python journey |
