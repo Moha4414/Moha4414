@@ -1,19 +1,37 @@
-# Hi, I'm Mohamed Ali
+# 👋 Hi, I'm Mohamed
 
-I am a networking student currently studying for my CCNA.
-I am also learning Python and Linux to become a network
-automation and cybersecurity engineer.
+## 🚀 About Me
 
-## What I am learning
-- Networking — CCNA (routing, switching, IP, VLANs)
-- Python — automation and scripting
-- Linux — command line and system administration
+I am a beginner learning **Python, Networking (CCNA), and Linux** with the goal of becoming a cybersecurity and network engineer.
 
-## My goal
-To become an independent programmer who can build
-network tools and security scripts without relying on AI.
+---
 
-## Progress
-| Day | What I learned |
-|-----|----------------|
-| Day 1 | Created GitHub profile, started Python journey |
+## 🧠 Skills I'm Learning
+
+* Python Programming 🐍
+* Networking (CCNA basics) 🌐
+* Linux System Administration 🐧
+* Git & GitHub 🔧
+
+---
+
+## 📁 My Projects
+
+* 📘 Python Learning Journey → (basic scripts, loops, functions)
+* 🌐 Networking Labs → (Packet Tracer, VLANs, routing)
+* 🐧 Linux Practice → (coming soon)
+
+---
+
+## 🎯 Goals
+
+* Become a Network Engineer
+* Move into Cybersecurity
+* Work with ISP or enterprise networks
+
+---
+
+## 📫 Contact
+
+* GitHub: https://github.com/Moha4414
+* Learning daily 🚀
